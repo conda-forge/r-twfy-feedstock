@@ -4,7 +4,7 @@
 
 package:
   name: r-twfy
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 87f185e6216fb35f3f80e86f4d4ccdec4c4ebc97661ad064b1f6a9887ca2bd93
 
 build:
-  number: 4
+  number: 5
   noarch: generic
 
   rpaths:
